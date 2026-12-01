@@ -145,6 +145,11 @@ P = [
     ("research", 1, "History-dependent multistate models of cascading failure", "Graph-structured CTMCs whose rates depend on each parent's last transition", "https://github.com/Shadowknight9284/ectbn", """
 With Prof. Michael LuValle (Statistics, Rutgers), September 2025 to present.
 
+**In plain English:** a way to model failures in large systems with many components, where the full model is too big
+to compute. The system is split into small units, and a failure in one unit changes the failure rates of its
+neighbours. Tracking each component's most recent transition (the "enriched state") is far more compact than the joint
+state of the whole system, and it still keeps the Markov property, so simulation and estimation stay tractable.
+
 - Proposed and developed a graph-structured continuous-time Markov chain whose rates depend on each parent's most
   recent transition.
 - Proved the enriched-state process is a time-homogeneous Markov chain; built an exact Gillespie simulator that avoids
@@ -158,6 +163,8 @@ With Prof. Michael LuValle (Statistics, Rutgers), September 2025 to present.
     ("research", 2, "Honors thesis: cascading failures in power grids", "Taking the multistate models to real grid data", "", """
 Co-advised by Profs. Michael LuValle (Statistics) and Robert Mieth (Industrial & Systems Engineering), September 2026
 to May 2027.
+
+**The question:** can a large energy grid be modeled with the history-dependent cascading-failure framework?
 
 - The applied counterpart of the multistate-model research: from simulation to real power-grid data on coupled
   failures and load.
@@ -173,6 +180,9 @@ With Prof. Michael Stein (Statistics, Rutgers), September 2026 to present.
 - Built a reproducible NOW-23 pipeline (2 km, 5-minute, 2015-2020); fitting Matérn and power-law kriging by REML under
   fixed-domain asymptotics.
 - Developing a method to reconstruct rotor-layer (100-300 m) wind from a dense 100 m map plus sparse vertical profiles.
+
+**Why it matters:** offshore turbines sweep roughly 100-300 m, but dense wind maps exist mostly at a single height. I
+share code, short talks and written reports with Prof. Stein as the method develops.
 """),
     ("research", 4, "Gaussian processes on compact manifolds", "Matérn fields on spheres, tori and lattices via SPDEs", "", """
 With Prof. Michael Stein, May to September 2026.
@@ -180,6 +190,8 @@ With Prof. Michael Stein, May to September 2026.
 - Worked out the theory for fitting GPs on compact manifolds (sphere, torus, lattices) via the SPDE form of Matérn
   fields.
 - Proposed empirical Bayesian kriging on local subsets to specify the Matérn model; wrote the first theory and code.
+
+The results so far are theoretical; this work fed directly into the offshore wind study.
 """),
     ("research", 5, "Diffusion models for offshore wind (enerdatasynth)", "Synthetic 24-hour wind profiles at 5-minute resolution", "https://github.com/ropes-lab/enerdatasynth", """
 With Prof. Robert Mieth (ROPES Lab), May to November 2026.
@@ -189,14 +201,32 @@ With Prof. Robert Mieth (ROPES Lab), May to November 2026.
 - Compared four denoising networks (MLP, dilated CNN, two Transformers); the dilated CNN best reproduced observed
   autocorrelation.
 - Built the wind module of [enerdatasynth](https://github.com/ropes-lab/enerdatasynth), submitted to IEEE PES General
-  Meeting 2027 (second author).
+  Meeting 2027 (second author); presented it at ROPES Lab group meetings.
+
+**How it was judged.** The dilated CNN was the most consistent model and best matched the autocorrelation and other
+temporal statistics of real profiles. Classifying low vs high wind regimes from the generated data reached 0.59-0.80
+accuracy against a 0.25 base rate. An honest finding from the paper: on distributional fidelity a simple climatology
+baseline still beats every generator preset (Wasserstein-1 of 0.15-0.25 m/s vs 1.0-2.4 m/s), which is where the next
+version needs to improve.
 """),
     ("research", 6, "Classifying aviation safety reports", "LoRA-tuned SafeAeroBERT on 184,368 NASA ASRS narratives", "", """
 NSF REU at Worcester Polytechnic Institute, sponsored by Collins Aerospace, May to October 2025.
 
 - Led a four-student team: proposed the direction, sourced the data, and managed tasks and sponsor meetings.
-- Designed the model, a LoRA-fine-tuned SafeAeroBERT (5-fold CV; micro-F1 0.80, subset accuracy 0.79), trained on
-  184,368 NASA ASRS narratives (1988-2024); first author of the manuscript.
+- Designed the model architecture; shared the scraping and training with the team. First author of the manuscript.
+
+**Data.** A TypeScript + Playwright crawler over NASA's ASRS Query Wizard collected monthly exports from January 1988 to
+December 2024: 184,368 narratives after cleaning, each tagged with any of four labels (Human Factors 56%, Aircraft 26%,
+Procedure 14%, Weather 5%), split 70/15/15.
+
+**Model.** SafeAeroBERT (BERT-base, about 110M parameters) with LoRA adapters on the attention query and value
+matrices (rank 4-32) and a 4-way multi-label head trained with binary cross-entropy; 5-fold cross-validation with a
+random search of 20 configurations per fold, on WPI's Turing HPC cluster.
+
+**Results.** Subset accuracy 0.79, micro-F1 0.80, macro-F1 0.72. Per label: Human Factors 0.85, Aircraft 0.83,
+Weather 0.62, Procedure 0.57; the rare labels are the hard part.
+
+Supported by NSF grant DMS-2244306 (WPI REU in Industrial Mathematics and Statistics).
 """),
     ("research", 7, "Mathematics LLM research", "Synthetic logic problems from textbooks and arXiv LaTeX", "", """
 With Prof. Ayush Khaitan (Mathematics, Rutgers), July 2024 to January 2025.
