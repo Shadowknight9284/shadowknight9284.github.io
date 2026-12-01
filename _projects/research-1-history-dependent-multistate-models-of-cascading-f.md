@@ -9,6 +9,11 @@ github: https://github.com/Shadowknight9284/ectbn
 
 With Prof. Michael LuValle (Statistics, Rutgers), September 2025 to present.
 
+**In plain English:** a way to model failures in large systems with many components, where the full model is too big
+to compute. The system is split into small units, and a failure in one unit changes the failure rates of its
+neighbours. Tracking each component's most recent transition (the "enriched state") is far more compact than the joint
+state of the whole system, and it still keeps the Markov property, so simulation and estimation stay tractable.
+
 - Proposed and developed a graph-structured continuous-time Markov chain whose rates depend on each parent's most
   recent transition.
 - Proved the enriched-state process is a time-homogeneous Markov chain; built an exact Gillespie simulator that avoids

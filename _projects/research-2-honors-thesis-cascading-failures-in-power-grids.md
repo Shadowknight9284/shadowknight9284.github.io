@@ -9,6 +9,8 @@ category: research
 Co-advised by Profs. Michael LuValle (Statistics) and Robert Mieth (Industrial & Systems Engineering), September 2026
 to May 2027.
 
+**The question:** can a large energy grid be modeled with the history-dependent cascading-failure framework?
+
 - The applied counterpart of the multistate-model research: from simulation to real power-grid data on coupled
   failures and load.
 - Developing likelihood-based estimators (closed-form, Poisson regression, Firth, Bayesian) for the history-dependent
