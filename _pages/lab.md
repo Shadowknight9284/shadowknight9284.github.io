@@ -7,7 +7,7 @@ nav: true
 nav_order: 2
 ---
 
-I run a small lab at home on a few machines in a Proxmox cluster. Nothing in it is a hosted AI product: the language
+I run a small lab at home: a Proxmox cluster with four GPUs. Nothing in it is a hosted AI product: the language
 model, the search index and the agents all run on my own hardware, and the agents can only **draft**. They never send
 an email, submit an application or post anything for me.
 

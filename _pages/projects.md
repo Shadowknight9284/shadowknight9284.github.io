@@ -4,7 +4,7 @@ title: projects
 permalink: /projects/
 description: Research and things I've built. Each card links to details or code.
 nav: true
-nav_order: 3
+nav_order: 4
 display_categories: [research, built]
 horizontal: false
 ---

@@ -1,8 +1,8 @@
 ---
 layout: post
-date: 2026-04-01
+date: 2026-10-01
 inline: true
 related_posts: false
 ---
 
-Became president of the **Rutgers Poker Club**.
+**QuoteGate** won a prize in the Lucera Trading Systems Challenge at HackRU Fall 2026.

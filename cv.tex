@@ -1,9 +1,11 @@
 %-------------------------
-% Resume / Master CV in LaTeX
-% Based on Jake Gutierrez resume template
+% Master Academic CV - Pranav Tikkawar
+% PhD application version (Statistics / OR, Fall 2027). Built 2026-11-17 from Tikkawar_CV.tex (GRFP).
+% Adds Publications (IEEE PES GM 2027 submission), research-first section order.
+% Final 2026-11-30.
 %------------------------
 
-\documentclass[letterpaper,10pt]{article}
+\documentclass[letterpaper,11pt]{article}
 
 \usepackage{latexsym}
 \usepackage[empty]{fullpage}
@@ -16,6 +18,7 @@
 \usepackage{fancyhdr}
 \usepackage[english]{babel}
 \usepackage{tabularx}
+\usepackage{needspace}
 \input{glyphtounicode}
 
 \pagestyle{fancy}
@@ -23,13 +26,14 @@
 \fancyfoot{}
 \renewcommand{\headrulewidth}{0pt}
 \renewcommand{\footrulewidth}{0pt}
+\setlength{\footskip}{4pt}
 
 % Adjust margins
 \addtolength{\oddsidemargin}{-0.55in}
 \addtolength{\evensidemargin}{-0.55in}
 \addtolength{\textwidth}{1.1in}
-\addtolength{\topmargin}{-0.6in}
-\addtolength{\textheight}{1.1in}
+\addtolength{\topmargin}{-0.7in}
+\addtolength{\textheight}{1.3in}
 
 \urlstyle{same}
 \raggedbottom
@@ -47,14 +51,14 @@
 %-------------------------
 % Custom commands
 \newcommand{\resumeItem}[1]{
-  \item\footnotesize{#1\vspace{-1pt}}
+  \item\small{#1\vspace{-1pt}}
 }
 
 \newcommand{\resumeSubheading}[4]{
   \vspace{-2pt}\item
     \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
       \textbf{#1} & #2 \\
-      \textit{\footnotesize #3} & \textit{\footnotesize #4} \\
+      \textit{\small #3} & \textit{\small #4} \\
     \end{tabular*}\vspace{-6pt}
 }
 
@@ -68,17 +72,19 @@
 \newcommand{\resumeProjectHeading}[2]{
     \vspace{-4pt}\item
     \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
-      \footnotesize #1 & #2 \\
+      \small #1 & #2 \\
     \end{tabular*}\vspace{-6pt}
 }
 
+% Visible TODO marker: resolve every \todo{} before sending
+\newcommand{\todo}[1]{\textcolor{red}{\textbf{[TODO: #1]}}}
 \newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-3pt}}
 
 \renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
 
-\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.12in, label={}, itemsep=1pt, topsep=1pt]}
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.12in, label={}, itemsep=0pt, topsep=0pt]}
 \newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
-\newcommand{\resumeItemListStart}{\begin{itemize}[leftmargin=0.15in, itemsep=1pt, topsep=1pt]}
+\newcommand{\resumeItemListStart}{\begin{itemize}[leftmargin=0.15in, itemsep=-1pt, topsep=1pt, parsep=0pt]}
 \newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-4pt}}
 
 %-------------------------------------------
@@ -91,9 +97,11 @@
     New Brunswick, NJ \\
     \vspace{1pt}
     \href{tel:1-732-266-4858}{732-266-4858} $|$
-    \href{mailto:pt422@scarletmail.rutgers.edu}{pt422@scarletmail.rutgers.edu} $|$
+    \href{mailto:pranavtikkawar@gmail.com}{pranavtikkawar@gmail.com} $|$
     \href{https://www.linkedin.com/in/pranav-tikkawar/}{linkedin.com/in/pranav-tikkawar} $|$
-    \href{https://github.com/Shadowknight9284}{github.com/Shadowknight9284}
+    \href{https://github.com/Shadowknight9284}{github.com/Shadowknight9284} \\
+    \vspace{3pt}
+    \small\textit{Research interests: spatio-temporal statistics, stochastic processes on networks, statistics for energy systems.}
 \end{center}
 
 %------------------------------------------
@@ -101,233 +109,259 @@
 %------------------------------------------
 \section{Education}
 \resumeSubHeadingListStart
-
 \resumeSubheading
   {Rutgers, The State University of New Jersey, Honors College}{New Brunswick, NJ}
-  {B.S. in Computer Science, Mathematics, Data Science, and Statistics; GPA: 3.84/4.00}{May 2027}
+  {B.S. in Computer Science, Mathematics, Data Science, and Statistics; GPA: 3.82/4.00}{Expected May 2027}
   \resumeItemListStart
-    \resumeItem{Graduate coursework: Time Series Analysis, Stochastic Processes, Spatial Statistics, and Simulation Methods.}
-    \resumeItem{Pursuing interdisciplinary training across computer science, mathematics, statistics, and data science.}
-    \resumeItem{Honors College student with advanced preparation for research and technical project work.}
+    \resumeItem{\textbf{Graduate coursework:} Advanced Time Series Analysis (Prof. Han Xiao), Stochastic Processes, Advanced Spatial Statistics (Prof. Michael Stein), Advanced Simulation Methods for Finance.}
+    \resumeItem{\textbf{In progress (Fall 2026):} Advanced Theory of Statistics I, Advanced Applied Statistics I, Mathematical Analysis.}
+    \resumeItem{\textbf{Honors:} Rutgers Honors College Scholarship; Dean's List (all semesters); NSF REU (Summer 2025); Prize, Lucera Trading Systems Challenge, HackRU Fall 2026; Directed Reading Program (all three terms).}
+    \resumeItem{\textbf{Skills:} Python, R, C++, SQL, C, MATLAB, Java, Git, Docker, Snowflake; Bayesian inference, Gaussian processes, spatial \& time-series methods, PyMC, PyTorch.}
   \resumeItemListEnd
-
 \resumeSubHeadingListEnd
 
 %------------------------------------------
-% Experience
+% Publications
 %------------------------------------------
-\section{Experience}
+\section{Publications \& Manuscripts}
+\begin{enumerate}[leftmargin=0.25in, itemsep=1pt, topsep=2pt, label={[\arabic*]}]
+  \item \small{S. Sharma, \textbf{P. Tikkawar}, M. Ghazanfariharandi, and R. Mieth, ``\textit{enerdatasynth}: An Extensible Conditional Diffusion Framework for Synthetic Energy Resource Profiles,'' submitted to \textit{IEEE PES General Meeting 2027}. Software: \href{https://github.com/ropes-lab/enerdatasynth}{github.com/ropes-lab/enerdatasynth}. Nov 2026.}
+  \item \small{\textbf{P. Tikkawar}, A. Legkodimov, E. Park, A. E. Rocha Jayasinha, G. Cao, H. Zheng, Y. F. Khalil, and J. Zou, ``Multi-Label Classification of Aircraft Safety and Reliability Reports via SafeAeroBERT with Low-Rank Adaptation,'' manuscript (NSF REU, WPI). 2025.}
+  \item \small{\textbf{P. Tikkawar}, ``History-Dependent Multistate Models of Cascading Failure,'' sole-author manuscript in preparation.}
+\end{enumerate}
+\vspace{-4pt}
+
+%------------------------------------------
+% Research Experience
+%------------------------------------------
+\section{Research Experience}
 \resumeSubHeadingListStart
 
 \resumeSubheading
-  {Data Analyst}{May 2026 -- Present}
-  {Sanofi}{Morristown, NJ}
+  {History-Dependent Multistate Models of Cascading Failure}{Sep 2025 -- Present}
+  {Advisor: Prof. Michael LuValle, Department of Statistics, Rutgers University}{New Brunswick, NJ}
   \resumeItemListStart
-    \resumeItem{Build a marketing mix modeling pipeline for Wayrilz to estimate channel ROI and marginal response across key marketing tactics.}
-    \resumeItem{Design time-series forecasting pipelines for prescription and sales data using Bayesian and machine learning models.}
-    \resumeItem{Develop an internal tool that connects analysts to Snowflake through an AI-powered chat interface, reducing manual query time.}
+    \resumeItem{Proposed and developed a graph-structured continuous-time Markov chain whose rates depend on each parent's most recent transition.}
+    \resumeItem{Proved the enriched-state process is a time-homogeneous Markov chain; built an exact Gillespie simulator that avoids the joint state space.}
+    \resumeItem{Studied identifiability and the existence of finite estimates under sparse data.}
+    \resumeItem{Showed in simulation that a current-state model can return a precise but biased estimate when failure pathways differ; tested the estimators on a simulated 150-component network.}
+    \resumeItem{Packaged the simulator and estimators as \texttt{ctmc\_network}, a tested Python library whose examples are checked against analytical steady states.}
   \resumeItemListEnd
 
 \resumeSubheading
-  {Lead AI/Math Research (via Worcester Polytechnic Institute)}{May 2025 -- Present}
-  {Collins Aerospace}{Worcester, MA}
+  {Honors Thesis: Cascading Failures in Power Grids}{Sep 2026 -- May 2027}
+  {Advisors: Profs. Michael LuValle (Statistics) and Robert Mieth (Industrial \& Systems Eng.)}{New Brunswick, NJ}
   \resumeItemListStart
-    \resumeItem{Developed a BERT-based LLM to classify aviation safety issues and surface targeted recommendations for effective mitigations.}
-    \resumeItem{Integrated NASA Aviation Safety Reporting System data into the training pipeline, exceeding prior research benchmarks by 22\%.}
-    \resumeItem{Collaborated on applied AI and math research to improve safety modeling and evaluation in aerospace systems.}
+    \resumeItem{Applied counterpart of the multistate-model research: taking the models from simulation to real power-grid data on coupled failures and load.}
+    \resumeItem{Developing likelihood-based estimators (closed-form, Poisson regression, Firth, Bayesian) for the history-dependent models and fitting them to PJM load data this semester.}
+    \resumeItem{Two-semester Interdisciplinary Honors Thesis co-advised across statistics and engineering, with a written thesis, oral defense, and public presentation (April 2027).}
   \resumeItemListEnd
 
 \resumeSubheading
-  {AI Researcher and Data Architect}{Jul 2024 -- Jan 2025}
-  {Muni Health}{Remote}
+  {Spatial Statistics of Offshore Wind}{Sep 2026 -- Present}
+  {Advisor: Prof. Michael Stein, Department of Statistics, Rutgers University}{New Brunswick, NJ}
   \resumeItemListStart
-    \resumeItem{Deployed a LLaMA 3–based AI agent that boosted anomaly detection precision in client health data by 19\%.}
-    \resumeItem{Led a 4-intern team to synthesize 400K+ public health records, increasing chatbot training data diversity by 35\%.}
-    \resumeItem{Contributed to data architecture and pipeline design for health data ingestion and model training.}
+    \resumeItem{Proposed and am leading a study of three-dimensional interpolation of hub-height wind off New Jersey using NREL NOW-23.}
+    \resumeItem{Built a reproducible NOW-23 pipeline (2 km, 5-minute, 2015--2020); fitting Mat\'ern and power-law kriging by REML under fixed-domain asymptotics.}
+    \resumeItem{Developing a method to reconstruct rotor-layer (100--300 m) wind from a dense 100 m map plus sparse vertical profiles.}
   \resumeItemListEnd
 
 \resumeSubheading
-  {Data Analyst}{May 2024 -- Aug 2024}
-  {MetroAnalytics}{Remote}
+  {Gaussian Processes on Compact Manifolds}{May 2026 -- Sep 2026}
+  {Advisor: Prof. Michael Stein, Department of Statistics, Rutgers University}{New Brunswick, NJ}
   \resumeItemListStart
-    \resumeItem{Analyzed data for operational and safety-focused projects, identifying process bottlenecks and improvement opportunities.}
-    \resumeItem{Built or refined analytical deliverables such as workflow maps, visualizations, or stakeholder-facing reports.}
-    \resumeItem{Presented findings and recommendations that supported process improvement and decision-making for clients.}
-  \resumeItemListEnd
-
-\resumeSubHeadingListEnd
-
-%------------------------------------------
-% Research
-%------------------------------------------
-\section{Research}
-\resumeSubHeadingListStart
-
-\resumeSubheading
-  {Diffusion Models for Energy Systems}{[Dates]}
-  {Research Project}{New Brunswick, NJ}
-  \resumeItemListStart
-    \resumeItem{Studying diffusion-based generative models for applications in energy systems and structured forecasting tasks.}
-    \resumeItem{Exploring how probabilistic generative modeling can capture uncertainty, temporal dependence, and system constraints.}
-    \resumeItem{Implementing experiments and evaluation pipelines for [energy load/grid/demand] forecasting applications.}
+    \resumeItem{Worked out the theory for fitting GPs on compact manifolds (sphere, torus, lattices) via the SPDE form of Mat\'ern fields.}
+    \resumeItem{Proposed empirical Bayesian kriging on local subsets to specify the Mat\'ern model; wrote the first theory and code.}
   \resumeItemListEnd
 
 \resumeSubheading
-  {Theoretical Spatio-temporal Modeling}{2025 -- Present}
-  {Research with Graduate Professor Advisor}{New Brunswick, NJ}
+  {Diffusion Models for Offshore Wind Data}{May 2026 -- Nov 2026}
+  {Advisor: Prof. Robert Mieth, Industrial \& Systems Engineering, Rutgers University}{New Brunswick, NJ}
   \resumeItemListStart
-    \resumeItem{Developing a 1D periodic Gaussian process model for spatio-temporal data with Markovian temporal structure and high-frequency spatial decay.}
-    \resumeItem{Investigating theoretical covariance structure and dependence properties for periodic spatio-temporal processes.}
-    \resumeItem{Studying scalable inference and modeling strategies for structured statistical applications.}
+    \resumeItem{Built a conditional denoising diffusion model generating synthetic 24-hour offshore wind profiles at 5-minute resolution.}
+    \resumeItem{Compared four denoising networks (MLP, dilated CNN, two Transformers); the dilated CNN best reproduced observed autocorrelation.}
+    \resumeItem{Led the wind-data component of a joint project with Sonakshi Sharma (PJM load data); helped write the paper in fall 2026.}
+    \resumeItem{Built the wind module of \texttt{enerdatasynth}, the open-source package in Publication [1] (second author).}
   \resumeItemListEnd
 
 \resumeSubheading
-  {Graph-based Markov Failure Models in Mechanical Systems}{Jul 2025 -- Present}
-  {Research with Undergraduate Professor Mentor}{New Brunswick, NJ}
+  {Multi-Label Classification of Aviation Safety Reports}{May 2025 -- Oct 2025}
+  {NSF REU, Worcester Polytechnic Institute; sponsored by Collins Aerospace}{Worcester, MA}
   \resumeItemListStart
-    \resumeItem{Proposed a graph-based Markov model that classifies component operating states and conditionally updates neighboring failure rates based on state transitions.}
-    \resumeItem{Modeled how local component failures propagate through network structure to capture system-level reliability behavior.}
-    \resumeItem{Analyzed the framework as a flexible approach for predictive maintenance and mechanical system failure modeling.}
-  \resumeItemListEnd
-
-\resumeSubheading
-  {Directed Research Program Presenter}{May 2024 -- Apr 2025}
-  {Independent Research}{New Brunswick, NJ}
-  \resumeItemListStart
-    \resumeItem{Presented a talk on reproducing kernel Hilbert spaces, their use in nonparametric estimation, and techniques to empirically encode geometric structure in data.}
-    \resumeItem{Connected RKHS methods to statistical learning problems involving flexible function classes and geometry-aware representations.}
-    \resumeItem{Prepared technical exposition for a student research audience through slides, derivations, and applied examples.}
+    \resumeItem{Led a four-student team: proposed the direction, sourced the data, and managed tasks and sponsor meetings.}
+    \resumeItem{Designed the model architecture, a LoRA-fine-tuned SafeAeroBERT (5-fold CV; micro-F1 0.80, subset accuracy 0.79), and shared the scraping and training on 184,368 NASA ASRS narratives (1988--2024); continued after the program to finish the manuscript as first author (see [2]).}
   \resumeItemListEnd
 
 \resumeSubheading
   {Mathematics Large Language Model Research}{Jul 2024 -- Jan 2025}
-  {Research with Undergraduate Professor Mentor}{New Brunswick, NJ}
+  {Advisor: Prof. Ayush Khaitan, Department of Mathematics, Rutgers University}{New Brunswick, NJ}
   \resumeItemListStart
-    \resumeItem{Designed one-shot-style synthetic logical problem tasks for math-focused LLM training using 1{,}500+ research papers and textbooks.}
-    \resumeItem{Built data generation pipelines for extracting and restructuring mathematical content into model-training examples.}
-    \resumeItem{Explored data-efficient finetuning strategies to improve mathematical reasoning performance in language models.}
+    \resumeItem{Built a parsing pipeline that turned probability textbooks and arXiv LaTeX into synthetic logic problems.}
+    \resumeItem{Built a second generator for simple math and logic questions to broaden the training set; fine-tuned a Llama 3 model on the combined data.}
+  \resumeItemListEnd
+
+\resumeSubheading
+  {Directed Reading Program (three terms)}{Jun 2024 -- May 2026}
+  {Department of Mathematics, Rutgers University}{New Brunswick, NJ}
+  \resumeItemListStart
+    \resumeItem{Directed reading with graduate mentors Forrest Thurman and Dennis Hou on stochastic calculus, stationary time series, and RKHS; a symposium talk each term (see Presentations).}
   \resumeItemListEnd
 
 \resumeSubHeadingListEnd
 
+
+
+
+
+
+
 %------------------------------------------
-% Projects
+% Selected Projects
 %------------------------------------------
-\section{Projects}
+\section{Selected Projects}
 \resumeSubHeadingListStart
-
 \resumeSubheading
-  {RUDegrees.com}{Aug 2024 -- Present}
-  {Full-Stack Degree Planning Platform}{New Brunswick, NJ}
+  {Hierarchical Bayesian Model of NFL Team Strength}{Nov 2025 -- Dec 2025}
+  {Course project, 16:958:587 Advanced Simulation Methods for Finance (graduate), solo}{Rutgers University}
   \resumeItemListStart
-    \resumeItem{Co-built a full-stack platform using Rutgers Degree Navigator data that optimizes course selection for 550+ students.}
-    \resumeItem{Scraped the full Rutgers Degree Navigator catalog and built a fully connected SQL database of degrees, courses, and prerequisites.}
-    \resumeItem{Developed infrastructure for student-facing degree planning, requirement tracking, and long-term academic optimization.}
+    \resumeItem{Modeled all 272 games of the 2024--25 NFL regular season with a hierarchical AR(1) model of weekly team ability; wrote a vectorized, team-blocked MCMC sampler.}
+    \resumeItem{Compared static, independent weekly, and AR(1) models: home-field advantage about 2 points across all three; week-to-week persistence $\phi \approx 0.75$.}
+    \resumeItem{Produced Wild Card win probabilities from 10,000 posterior-predictive simulations per game.}
   \resumeItemListEnd
-
 \resumeSubheading
-  {Proxmox Homelab Large Language Model Service}{Jun 2025 -- Present}
-  {Distributed RAG System}{New Brunswick, NJ}
+  {Pharma Spatial: Promotion, Prescribing, and Disease Burden}{Nov 2026 -- Present}
+  {Personal project; github.com/Shadowknight9284/pharma-spatial}{}
   \resumeItemListStart
-    \resumeItem{Self-host an LLM as a private API (currently Qwen2.5-7B-Instruct) backing personal tools including code assistants and RAG services.}
-    \resumeItem{Implemented a RAG pipeline over personal data (calendar, notes, essays) in a vector database for low-latency, private querying.}
-    \resumeItem{Built supporting homelab infrastructure for private model serving, experimentation, and retrieval workflows.}
+    \resumeItem{Asks where pharmaceutical companies promote, where their products sell, and how both line up with disease burden, using only public data (Medicare prescribing and payments, CDC health measures, Census).}
+    \resumeItem{Built a PostGIS pipeline linking about 18 GB of records a year to the prescriber and county level, and an interactive D3 county map.}
+    \resumeItem{Fit an additive Gaussian process with local and regional Mat\'ern kernels to separate where a county is from what it looks like, checked by cross-validation against a linear baseline.}
   \resumeItemListEnd
-
 \resumeSubheading
-  {NFL Wildcard Prediction}{[Dates]}
-  {Independent Project}{New Brunswick, NJ}
+  {QuoteGate: Fail-Safe Simulated Trading System}{Oct 2026}
+  {HackRU Fall 2026: prize winner, Lucera Trading Systems Challenge track}{github.com/Shadowknight9284/quote-gate}
   \resumeItemListStart
-    \resumeItem{Built a predictive modeling pipeline to forecast NFL wildcard outcomes using historical team, player, and game-level data.}
-    \resumeItem{Engineered features from performance statistics, matchup context, and recent team trends to improve predictive signal.}
-    \resumeItem{Evaluated model performance against baselines and analyzed which variables most influenced predictions.}
+    \resumeItem{Two-person team; led ideation, system design and development, hardware setup, and strategy.}
+    \resumeItem{Simulated quote aggregation and order routing that refuses stale prices, halts on unknown order outcomes, and reconciles every fill; 224 automated tests.}
+    \resumeItem{Showed an order-book-imbalance signal is real (hit rate 0.633 vs.\ 0.502 under a null) but unprofitable after spread and fees across 30 seeded runs.}
   \resumeItemListEnd
-
 \resumeSubheading
-  {Poker TrueSkill Ranking System}{[Dates]}
-  {Independent / Club Project}{New Brunswick, NJ}
+  {Probabilistic Stock-Price Forecasting Pipeline}{Nov 2025 -- Dec 2025}
+  {Course final project, CS 439 Introduction to Data Science}{github.com/Shadowknight9284/Intro\_DS\_Final\_Project}
   \resumeItemListStart
-    \resumeItem{Built a ranking system for poker players using TrueSkill-style probabilistic rating methods to estimate relative skill over repeated games.}
-    \resumeItem{Modeled uncertainty in player strength and updated rankings dynamically as new match results were observed.}
-    \resumeItem{Analyzed ranking stability, player trajectories, and behavior under different game volumes and competitive settings.}
+    \resumeItem{Group project that I directed: proposed the approach, wrote most of the theory and the report, and implemented the fractional Brownian motion simulation and kernel density estimation.}
+    \resumeItem{Four-stage pipeline: volatility and mean-reversion estimation, fractional Brownian motion path simulation, XGBoost trained on synthetic plus real data, and Monte Carlo with kernel density estimates for forecast intervals.}
   \resumeItemListEnd
-
 \resumeSubheading
-  {Synthetic Time Series Data Generator}{[Dates]}
-  {Independent / Research Project}{New Brunswick, NJ}
+  {Poker TrueSkill \& Predictive Game Modeling}{Sep 2026 -- Present}
+  {Personal project, in development}{}
   \resumeItemListStart
-    \resumeItem{Developed a synthetic time series generation pipeline to create realistic sequential data for forecasting, simulation, and model evaluation.}
-    \resumeItem{Designed mechanisms to preserve temporal dependence, distributional structure, and controllable pattern variation across generated samples.}
-    \resumeItem{Used the generator to test downstream models under data-limited settings and compare robustness across forecasting setups.}
+    \resumeItem{Bayesian TrueSkill rating system for multiplayer card games, tested on synthetic data.}
+    \resumeItem{Being adapted to rank entrants in the Rutgers Poker Club's poker-bot competition, which I organize.}
   \resumeItemListEnd
-
+\resumeSubheading
+  {Private LLM \& RAG Infrastructure}{Jun 2025 -- Present}
+  {Personal homelab project}{}
+  \resumeItemListStart
+    \resumeItem{Built a 4-GPU Proxmox inference server (68 GB VRAM) running vLLM and LangGraph agents for local retrieval.}
+    \resumeItem{Runs my own agent orchestrator, a personal assistant that automates job tracking, applications, and daily planning, with a local voice-LLM interface.}
+  \resumeItemListEnd
 \resumeSubHeadingListEnd
 
 %------------------------------------------
-% Leadership & Activities
+% Industry
 %------------------------------------------
-\section{Leadership \& Activities}
+\section{Industry Experience}
 \resumeSubHeadingListStart
-
 \resumeSubheading
-  {President}{Sep 2023 -- Present}
+  {Advanced Analytics Intern}{May 2026 -- Aug 2026}
+  {Sanofi}{Morristown, NJ}
+  \resumeItemListStart
+    \resumeItem{Built a Bayesian marketing mix model for a rare-disease product to estimate return on each marketing channel and guide reallocation of spend.}
+    \resumeItem{Built a Gaussian process tool that flags ZIP codes over- or under-represented relative to their neighbors across indications in IQVIA syndicated data.}
+    \resumeItem{Built Python/SQL pipelines from Snowflake to the marketing mix models and parallelized the team's model code.}
+    \resumeItem{Side project: an LLM agent, used within the team, that converts natural-language requests into SQL.}
+  \resumeItemListEnd
+\resumeSubheading
+  {AI Researcher \& Data Architect}{Jul 2024 -- Jan 2025}
+  {Muni Health}{Remote}
+  \resumeItemListStart
+    \resumeItem{Pre-seed startup: built the data aggregation and cleaning layer from the ground up, connecting public health record sources.}
+    \resumeItem{Built a prototype Llama 3 anomaly-detection agent for public health records.}
+    \resumeItem{Trained and led four interns on the company's data, internal systems, normalization, and validation.}
+  \resumeItemListEnd
+\resumeSubHeadingListEnd
+
+%------------------------------------------
+% Presentations
+%------------------------------------------
+\section{Presentations}
+\resumeSubHeadingListStart
+  \resumeProjectHeading{\textit{Synthetic offshore wind profiles with diffusion models}, ROPES Lab group meeting (Prof. Mieth)}{Aug 2026}
+  \resumeProjectHeading{\textit{Reproducing Kernel Hilbert Spaces \& Nonparametric Function Estimation}, Rutgers DRP Symposium}{May 2026}
+  \resumeProjectHeading{\textit{Multi-Label Classification of Aviation Safety Reports}, NSF REU End-of-Program Symposium, WPI}{Aug 2025}
+  \resumeProjectHeading{\textit{Wold Decomposition Theorem}, Rutgers DRP Symposium}{May 2025}
+  \resumeProjectHeading{\textit{Introduction to Stochastic Calculus and Its Applications in Finance}, Rutgers DRP Symposium}{Aug 2024}
+\resumeSubHeadingListEnd
+
+%------------------------------------------
+% Teaching & Mentoring
+%------------------------------------------
+\section{Teaching \& Mentoring}
+\resumeSubHeadingListStart
+  \resumeSubheading
+    {FIGS Peer Instructor (Instructor of Record)}{Sep 2026 -- Dec 2026}
+    {Rutgers University, \textit{Exploring Data Science \& Analytics}}{New Brunswick, NJ}
+    \resumeItemListStart
+      \resumeItem{Selected competitively; designed and teach a full 10-week seminar (syllabus, slides, assignments, rubrics) for 14 first-year students, and advise them one-on-one.}
+      \resumeItem{Completed 3 credits of pedagogy and curriculum-design training (Spring 2026).}
+    \resumeItemListEnd
+  \resumeSubheading
+    {Computer Science Tutor, RU CATS}{Sep 2025 -- May 2026}
+    {Rutgers University}{New Brunswick, NJ}
+    \resumeItemListStart
+      \resumeItem{Tutored CS 111 (Introduction to Computer Science) and CS 112 (Data Structures), about 5 hours a week.}
+    \resumeItemListEnd
+  \resumeSubheading
+    {Honors College Peer Mentor}{Sep 2024 -- May 2025}
+    {Rutgers University Honors College}{New Brunswick, NJ}
+    \resumeItemListStart
+      \resumeItem{Mentored and tutored about 5 students, around 6 hours a week, through sophomore year.}
+    \resumeItemListEnd
+\resumeSubHeadingListEnd
+
+%------------------------------------------
+% Leadership
+%------------------------------------------
+\section{Leadership \& Service}
+\resumeSubHeadingListStart
+\resumeSubheading
+  {President (Sep 2026 -- Present); Events Head (Sep 2024 -- May 2026)}{Sep 2024 -- Present}
   {Rutgers Data Science Club}{New Brunswick, NJ}
   \resumeItemListStart
-    \resumeItem{Developed new marketing channels, teaching methods, and industry partnerships, driving a 30\% increase in club member retention.}
-    \resumeItem{Expanded the board and clarified sub-team roles to handle growing workload while delegating responsibilities more efficiently.}
-    \resumeItem{Led workshops, project series, and collaborative programming to strengthen applied data science engagement on campus.}
+    \resumeItem{Grew the board from 7 to 17 members and membership from about 200 to 250; about 40 per meeting, 13 events per year.}
+    \resumeItem{Created and led 20+ workshops on statistics, machine learning, and data science.}
+    \resumeItem{Started the club's datathon (Fall 2025: built participant datasets from the Rutgers course-schedule and campus-bus APIs plus a synthetic demographic set) and ``Data Detectives'' (judging which claims a dataset can support).}
+    \resumeItem{Built industry partnerships with companies including Bloomberg, LPL Financial, and Rockstar Games.}
   \resumeItemListEnd
-
 \resumeSubheading
-  {President}{Apr 2026 -- Present}
-  {Poker Club}{New Brunswick, NJ}
-  \resumeItemListStart
-    \resumeItem{Lead club operations, event planning, and community-building initiatives for students interested in poker and game theory.}
-    \resumeItem{Organize competitive and educational events focused on probability, strategy, and decision-making.}
-    \resumeItem{Promote a culture of strategic thinking, risk management, and responsible play through regular meetings and tournaments.}
-  \resumeItemListEnd
-
-\resumeSubheading
-  {Road to Quantitative Finance Co-Head}{Mar 2025 -- Present}
+  {Senior Director, Road to Quantitative Finance}{Mar 2025 -- Present}
   {Rutgers Quantitative Finance Club}{New Brunswick, NJ}
   \resumeItemListStart
-    \resumeItem{Designed a program to mentor a cohort of freshmen toward competitive quant internships through targeted advice and directed projects.}
-    \resumeItem{Supported a live intercollegiate trading competition as primary logistics lead and poker prize organizer.}
-    \resumeItem{Helped students build technical, market, and interviewing skills through guided projects and structured mentorship.}
+    \resumeItem{Lead the freshman mentorship program (about 15 new students a year; 40 enrolled); logistics organizer for an intercollegiate algorithmic trading competition (20+ schools).}
   \resumeItemListEnd
-
 \resumeSubheading
-  {General Assembly Head}{[Dates]}
-  {Model United Nations Club}{New Brunswick, NJ}
+  {Co-creator, RUDegrees.com}{Aug 2024 -- Present}
+  {With Yash Nishikant}{New Brunswick, NJ}
   \resumeItemListStart
-    \resumeItem{Chaired General Assembly sessions, moderating debate and guiding delegates through formal parliamentary procedure.}
-    \resumeItem{Organized training sessions on resolution writing, public speaking, and policy research for new and returning delegates.}
-    \resumeItem{Coordinated logistics for conferences and internal simulations to strengthen preparation and competitive performance.}
+    \resumeItem{Built a degree-planning website used by 550+ Rutgers students, parsing degree requirements into a database.}
   \resumeItemListEnd
-
 \resumeSubheading
-  {Seva / Service Chair}{[Dates]}
-  {Hindu Student Council}{New Brunswick, NJ}
+  {President}{Sep 2026 -- Present}
+  {Rutgers Poker Club}{New Brunswick, NJ}
   \resumeItemListStart
-    \resumeItem{Planned and coordinated community service and seva initiatives in partnership with local organizations.}
-    \resumeItem{Led outreach efforts to increase student participation in service projects and cultural events.}
-    \resumeItem{Managed event logistics and volunteer coordination to ensure smooth execution of service activities.}
+    \resumeItem{Organize club tournaments and a poker-bot coding competition (Nov--Dec 2026); teach game theory, expected value, and decision-making under uncertainty.}
   \resumeItemListEnd
-
 \resumeSubHeadingListEnd
 
-%------------------------------------------
-% Skills
-%------------------------------------------
-\section{Skills}
-\begin{itemize}[leftmargin=0.15in, label={}]
-  \small{
-    \item{
-      \textbf{Languages}{: Python, R, SQL, C, C++, Java, MATLAB, HTML, CSS, JavaScript, LaTeX} \\
-      \textbf{Libraries/Frameworks}{: PyTorch, TensorFlow, Scikit-learn, Pandas, NumPy, Flask, Hugging Face} \\
-      \textbf{Tools}{: Git, Proxmox, Linux, Jupyter, Docker}
-    }
-  }
-\end{itemize}
 
 \end{document}
