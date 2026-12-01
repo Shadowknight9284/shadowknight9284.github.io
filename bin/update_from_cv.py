@@ -52,7 +52,7 @@ subtitle: Statistics · Mathematics · Computer Science · Data Science, Rutgers
 
 profile:
   align: right
-  image:
+  image: prof_pic.jpg
   image_circular: false
   more_info:
 
@@ -534,4 +534,6 @@ lab = (R / "_pages/lab.md").read_text()
 lab = lab.replace("I run a small lab at home on a few machines in a Proxmox cluster.",
                   "I run a small lab at home: a Proxmox cluster with four GPUs.")
 (R / "_pages/lab.md").write_text(lab)
+for src, dst in (("out/prof_pic.jpg", "assets/img/prof_pic.jpg"), ("out/prof_pic.jpg", "headshot.jpg")):
+    shutil.copy(W / src, R / dst)  # headshot from Math-Notes/DRP/headshot.pdf; headshot.jpg is what the resume's about_me.tex uses
 print("updated from CV")
