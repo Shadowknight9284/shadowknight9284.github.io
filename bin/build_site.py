@@ -24,7 +24,7 @@ for d in ("_posts", "_news", "_projects", "_books", "_teachings", "assets/jupyte
     shutil.rmtree(R / d, ignore_errors=True)
 for f in ("about_einstein", "books", "dropdown", "news", "plugins", "profiles", "publications", "teaching"):
     (R / f"_pages/{f}.md").unlink(missing_ok=True)
-for f in (R / "assets/img").glob("*.jpg"):
+for f in [*(R / "assets/img").glob("*.jpg"), *(R / "assets/img").glob("*.png")]:
     f.unlink()
 (R / "_bibliography/papers.bib").write_text("")
 

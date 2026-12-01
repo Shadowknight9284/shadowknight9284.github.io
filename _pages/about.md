@@ -6,7 +6,7 @@ subtitle: Statistics · Mathematics · Computer Science · Data Science, Rutgers
 
 profile:
   align: right
-  image:
+  image: prof_pic.jpg
   image_circular: false
   more_info:
 
