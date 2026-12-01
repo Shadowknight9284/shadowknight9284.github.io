@@ -1,0 +1,126 @@
+cv:
+  name: Pranav Tikkawar
+  label: Statistics, Mathematics, Computer Science and Data Science, Rutgers
+  email: pt422@scarletmail.rutgers.edu
+  location: New Brunswick, NJ
+  image: ""
+  summary: Senior at Rutgers Honors College applying to statistics PhD programs for fall 2027.
+
+  social_networks:
+    - network: GitHub
+      username: Shadowknight9284
+    - network: LinkedIn
+      username: pranav-tikkawar
+
+  sections:
+    Education:
+      - institution: Rutgers, The State University of New Jersey, Honors College
+        location: New Brunswick, NJ
+        area: Computer Science, Mathematics, Data Science, and Statistics
+        studyType: B.S.
+        end_date: 2027-05
+        score: "GPA 3.82/4.00"
+        highlights:
+          - "Graduate coursework: Time Series Analysis, Stochastic Processes, Spatial Statistics, and Simulation Methods."
+
+    Experience:
+      - company: Sanofi
+        position: Data Analyst
+        location: Morristown, NJ
+        start_date: 2026-05
+        end_date: present
+        highlights:
+          - Build a marketing mix modeling pipeline for Wayrilz to estimate channel ROI and marginal response across key marketing tactics.
+          - Design time-series forecasting pipelines for prescription and sales data using Bayesian and machine learning models.
+          - Develop an internal tool that connects analysts to Snowflake through an AI-powered chat interface, reducing manual query time.
+      - company: Collins Aerospace (via Worcester Polytechnic Institute)
+        position: Lead AI/Math Research
+        location: Worcester, MA
+        start_date: 2025-05
+        end_date: present
+        highlights:
+          - Developed a BERT-based LLM to classify aviation safety issues and surface targeted recommendations for mitigations.
+          - Integrated NASA Aviation Safety Reporting System data into the training pipeline, exceeding prior research benchmarks by 22%.
+      - company: Muni Health
+        position: AI Researcher and Data Architect
+        location: Remote
+        start_date: 2024-07
+        end_date: 2025-01
+        highlights:
+          - Deployed a LLaMA 3-based AI agent that boosted anomaly detection precision in client health data by 19%.
+          - Led a 4-intern team to synthesize 400K+ public health records, increasing chatbot training data diversity by 35%.
+      - company: MetroAnalytics
+        position: Data Analyst
+        location: Remote
+        start_date: 2024-05
+        end_date: 2024-08
+        highlights:
+          - Analyzed data for operational and safety-focused projects, identifying process bottlenecks and improvement opportunities.
+          - Presented findings and recommendations that supported process improvement for clients.
+
+    Research:
+      - name: Theoretical Spatio-temporal Modeling
+        summary: With a graduate faculty advisor.
+        start_date: 2025
+        end_date: present
+        highlights:
+          - Developing a 1D periodic Gaussian process model for spatio-temporal data with Markovian temporal structure and high-frequency spatial decay.
+          - Investigating theoretical covariance structure and dependence properties for periodic spatio-temporal processes.
+      - name: Graph-based Markov Failure Models in Mechanical Systems
+        summary: With a faculty mentor.
+        start_date: 2025-07
+        end_date: present
+        highlights:
+          - Proposed a graph-based Markov model that classifies component operating states and conditionally updates neighboring failure rates based on state transitions.
+      - name: Diffusion Models for Energy Systems
+        highlights:
+          - Studying diffusion-based generative models for energy systems and structured forecasting tasks.
+      - name: Directed Research Program Presenter
+        start_date: 2024-05
+        end_date: 2025-04
+        highlights:
+          - Presented a talk on reproducing kernel Hilbert spaces, their use in nonparametric estimation, and techniques to empirically encode geometric structure in data.
+      - name: Mathematics Large Language Model Research
+        summary: With a faculty mentor.
+        start_date: 2024-07
+        end_date: 2025-01
+        highlights:
+          - Designed one-shot-style synthetic logical problem tasks for math-focused LLM training using 1,500+ research papers and textbooks.
+
+    Projects:
+      - name: RUDegrees.com
+        start_date: 2024-08
+        end_date: present
+        highlights:
+          - Co-built a full-stack platform using Rutgers Degree Navigator data that optimizes course selection for 550+ students.
+      - name: Self-hosted LLM lab
+        start_date: 2025-06
+        end_date: present
+        highlights:
+          - Local 30B model, hybrid (vector + keyword) search with a reranker over ~19K chunks of my notes, code and papers, and draft-only agents; retrieval test at 83.6% top-5.
+      - name: Poker TrueSkill Ranking System
+        highlights:
+          - Bayesian ratings for poker players from session log-returns, with uncertainty in each player's skill.
+
+    Leadership:
+      - name: President, Rutgers Data Science Club
+        start_date: 2023-09
+        end_date: present
+        highlights:
+          - Developed new marketing channels, teaching methods, and industry partnerships, driving a 30% increase in member retention.
+      - name: President, Rutgers Poker Club
+        start_date: 2026-04
+        end_date: present
+      - name: Road to Quantitative Finance Co-Head, Rutgers Quantitative Finance Club
+        start_date: 2025-03
+        end_date: present
+        highlights:
+          - Designed a program mentoring a cohort of freshmen toward competitive quant internships.
+
+    Skills:
+      - name: Languages
+        keywords: "Python, R, SQL, C, C++, Java, MATLAB, JavaScript, LaTeX"
+      - name: Libraries
+        keywords: "PyTorch, TensorFlow, scikit-learn, pandas, NumPy, Hugging Face, Flask"
+      - name: Tools
+        keywords: "Git, Linux, Docker, Proxmox, Jupyter"
