@@ -53,3 +53,21 @@ search never returned.
 
 Short public entries from my daily journal, about what I built, learned and worked on. Nothing goes up unless I
 approve it. [Read the notebook](/blog/).
+
+<div id="private-links" hidden markdown="0" style="margin-top:2rem;padding:1rem;border:1px solid var(--global-divider-color);border-radius:8px">
+  <strong>My lab (private network only)</strong>
+  <p style="margin:.4rem 0 .6rem;font-size:.9rem">These only open from devices on my own network.</p>
+  <a class="btn btn-sm z-depth-0" role="button" href="https://hermes-vm.tail5c4963.ts.net:8443" target="_blank" rel="noopener">Dashboard</a>
+  <a class="btn btn-sm z-depth-0" role="button" href="https://pranavcodingvm.tail5c4963.ts.net" target="_blank" rel="noopener">Open WebUI</a>
+  <a class="btn btn-sm z-depth-0" role="button" href="https://hermes-vm.tail5c4963.ts.net" target="_blank" rel="noopener">Hermes</a>
+</div>
+<script>
+  // Shown only when this browser can reach my private network (or when I open /lab/#private).
+  (function () {
+    var box = document.getElementById("private-links");
+    if (location.hash === "#private") { box.hidden = false; return; }
+    var img = new Image();
+    img.onload = function () { box.hidden = false; };
+    img.src = "https://hermes-vm.tail5c4963.ts.net:8443/icon-192.png?probe=" + Date.now();
+  })();
+</script>
