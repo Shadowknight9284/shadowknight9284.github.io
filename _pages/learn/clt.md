@@ -39,4 +39,4 @@ rolls do you need?</summary>
 <b>Four times as many.</b> The spread is $\sigma/\sqrt n$, so halving it needs $\sqrt n$ to double, i.e. $n$ to
 quadruple. Try $n = 5$ and then $n = 20$ above.</details>
 
-<p class="lesson-meta">That's the pilot: three lessons. Feedback welcome.</p>
+<p class="lesson-meta">Next: <a href="/learn/distributions/">distributions and the chance of an interval →</a></p>
