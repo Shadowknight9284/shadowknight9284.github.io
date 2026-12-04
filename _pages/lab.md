@@ -60,6 +60,7 @@ approve it. [Read the notebook](/blog/).
   <a class="btn btn-sm z-depth-0" role="button" href="https://hermes-vm.tail5c4963.ts.net:8443" target="_blank" rel="noopener">Dashboard</a>
   <a class="btn btn-sm z-depth-0" role="button" href="https://pranavcodingvm.tail5c4963.ts.net" target="_blank" rel="noopener">Open WebUI</a>
   <a class="btn btn-sm z-depth-0" role="button" href="https://hermes-vm.tail5c4963.ts.net" target="_blank" rel="noopener">Hermes</a>
+  <a class="btn btn-sm z-depth-0" role="button" href="https://hermes-vm.tail5c4963.ts.net:8443/homelab" target="_blank" rel="noopener">Homelab status</a>
 </div>
 <script>
   // Shown only when this browser can reach my private network (or when I open /lab/#private).
