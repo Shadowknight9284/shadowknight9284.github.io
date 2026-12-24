@@ -16,8 +16,8 @@ cv:
     Education:
       - institution: Rutgers, The State University of New Jersey, Honors College
         location: New Brunswick, NJ
-        area: Computer Science, Mathematics, Data Science, and Statistics
-        studyType: B.S.
+        area: Computer Science, Mathematics, and Data Science (B.S.); Statistics (B.A.)
+        studyType: B.S. and B.A.
         end_date: 2027-05
         highlights:
           - "GPA 3.82/4.00. Expected May 2027."

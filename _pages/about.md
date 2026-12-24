@@ -2,7 +2,7 @@
 layout: about
 title: about
 permalink: /
-subtitle: Statistics · Mathematics · Computer Science · Data Science, Rutgers Honors College (B.S. expected May 2027)
+subtitle: Statistics · Mathematics · Computer Science · Data Science, Rutgers Honors College (expected May 2027)
 
 profile:
   align: right
