@@ -435,7 +435,7 @@ cv:
         start_date: 2025-06
         end_date: present
         highlights:
-          - Built a 4-GPU Proxmox inference server (68 GB VRAM) running vLLM and LangGraph agents for local retrieval.
+          - Built a 5-GPU Proxmox inference server (76 GB VRAM) running vLLM and LangGraph agents for local retrieval.
           - Runs my own agent orchestrator, a personal assistant that automates job tracking, applications, and daily planning, with a local voice-LLM interface.
 
     Experience:
@@ -532,7 +532,7 @@ cv:
 # ---------- Lab page: match the CV's description of the hardware ----------
 lab = (R / "_pages/lab.md").read_text()
 lab = lab.replace("I run a small lab at home on a few machines in a Proxmox cluster.",
-                  "I run a small lab at home: a Proxmox cluster with four GPUs.")
+                  "I run a small lab at home: a Proxmox cluster with five GPUs.")
 (R / "_pages/lab.md").write_text(lab)
 for src, dst in (("out/prof_pic.jpg", "assets/img/prof_pic.jpg"), ("out/prof_pic.jpg", "headshot.jpg")):
     shutil.copy(W / src, R / dst)  # headshot from Math-Notes/DRP/headshot.pdf; headshot.jpg is what the resume's about_me.tex uses
