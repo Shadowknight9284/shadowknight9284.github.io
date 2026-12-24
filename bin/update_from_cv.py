@@ -48,7 +48,7 @@ w("_pages/about.md", """
 layout: about
 title: about
 permalink: /
-subtitle: Statistics · Mathematics · Computer Science · Data Science, Rutgers Honors College (B.S. expected May 2027)
+subtitle: Statistics · Mathematics · Computer Science · Data Science, Rutgers Honors College (expected May 2027)
 
 profile:
   align: right
@@ -309,8 +309,8 @@ cv:
     Education:
       - institution: Rutgers, The State University of New Jersey, Honors College
         location: New Brunswick, NJ
-        area: Computer Science, Mathematics, Data Science, and Statistics
-        studyType: B.S.
+        area: Computer Science, Mathematics, and Data Science (B.S.); Statistics (B.A.)
+        studyType: B.S. and B.A.
         end_date: 2027-05
         highlights:
           - "GPA 3.82/4.00. Expected May 2027."
