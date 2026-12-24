@@ -142,7 +142,7 @@ cv:
         start_date: 2025-06
         end_date: present
         highlights:
-          - Built a 4-GPU Proxmox inference server (68 GB VRAM) running vLLM and LangGraph agents for local retrieval.
+          - Built a 5-GPU Proxmox inference server (76 GB VRAM) running vLLM and LangGraph agents for local retrieval.
           - Runs my own agent orchestrator, a personal assistant that automates job tracking, applications, and daily planning, with a local voice-LLM interface.
 
     Experience:
