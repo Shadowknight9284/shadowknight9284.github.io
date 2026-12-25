@@ -1,0 +1,11 @@
+---
+layout: page
+---
+{%- comment -%} Same ending on every project page: its links, then the way back. {%- endcomment -%}
+{{ content }}
+
+<p class="project-links" style="margin-top: 2.5rem; padding-top: 1rem; border-top: 1px solid var(--global-divider-color)">
+  <a href="{{ '/projects/' | relative_url }}">&larr; All projects</a>
+  {% if page.demo %}&nbsp;&middot;&nbsp; <a href="{{ page.demo }}">Live site</a>{% endif %}
+  {% if page.github %}&nbsp;&middot;&nbsp; <a href="{{ page.github }}">Code on GitHub</a>{% endif %}
+</p>

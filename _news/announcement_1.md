@@ -1,5 +1,6 @@
 ---
 layout: post
+title: "enerdatasynth submitted to IEEE PES General Meeting 2027"
 date: 2026-11-01
 inline: true
 related_posts: false

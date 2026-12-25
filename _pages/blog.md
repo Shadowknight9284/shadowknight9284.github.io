@@ -1,7 +1,8 @@
 ---
-layout: default
+layout: page
 permalink: /blog/
-title: blog
+title: lab notebook
+description: Short notes on what I built, learned and worked on. Each entry is approved by me before it goes up.
 nav: false
 nav_order: 1
 pagination:
@@ -16,20 +17,9 @@ pagination:
     after: 3 # The number of links after the current page
 ---
 
-<div class="post">
+<div class="notebook">
 
-{% assign blog_name_size = site.blog_name | size %}
-{% assign blog_description_size = site.blog_description | size %}
-
-{% if blog_name_size > 0 or blog_description_size > 0 %}
-
-  <div class="header-bar">
-    <h1>{{ site.blog_name }}</h1>
-    <h2>{{ site.blog_description }}</h2>
-  </div>
-  {% endif %}
-
-{% if site.display_tags and site.display_tags.size > 0 or site.display_categories and site.display_categories.size > 0 %}
+{% if site.display_tags.size > 0 or site.display_categories.size > 0 %}
 
   <div class="tag-category-list">
     <ul class="p-0 m-0">
@@ -100,6 +90,8 @@ pagination:
     <hr>
 
 {% endif %}
+
+  {% if site.posts.size == 0 %}<p>No entries yet.</p>{% endif %}
 
   <ul class="post-list">
 

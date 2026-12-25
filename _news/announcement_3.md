@@ -1,5 +1,6 @@
 ---
 layout: post
+title: "Honors thesis and offshore wind study begin"
 date: 2026-09-01
 inline: true
 related_posts: false

@@ -1,5 +1,5 @@
 ---
-layout: page
+layout: project
 title: "QuoteGate"
 description: "Fail-safe simulated trading system; prize at HackRU Fall 2026"
 importance: 2

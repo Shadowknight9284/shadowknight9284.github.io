@@ -1,5 +1,5 @@
 ---
-layout: page
+layout: project
 title: "Poker TrueSkill"
 description: "Bayesian ratings for multiplayer card games"
 importance: 6

@@ -1,5 +1,5 @@
 ---
-layout: page
+layout: project
 title: "Hierarchical Bayesian NFL model"
 description: "Weekly team strength as an AR(1) process; custom MCMC"
 importance: 4

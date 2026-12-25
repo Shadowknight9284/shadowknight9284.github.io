@@ -1,14 +1,13 @@
 ---
-layout: page
+layout: lesson
 title: How much does a series remember?
 permalink: /learn/acf/
-description: Autocorrelation for time series: sample ACF vs the true ACF for white noise, AR(1), MA(1), and why a random walk has none. Notes by Nav.
+description: "Autocorrelation for time series: sample ACF vs the true ACF for white noise, AR(1), MA(1), and why a random walk has none."
+lesson: 6
+topic: time series
+minutes: 7
 nav: false
 ---
-{% include learn_widget_css.html %}
-
-<p class="lesson-meta">Notes by Nav · time series · about 7 minutes · <a href="/learn/coverage/">← confidence intervals</a></p>
-
 **The question.** Today's value of a series is often related to yesterday's. How do you measure that memory, and
 how do you tell real memory from noise?
 

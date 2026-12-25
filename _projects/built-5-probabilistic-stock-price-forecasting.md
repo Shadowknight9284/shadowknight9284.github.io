@@ -1,5 +1,5 @@
 ---
-layout: page
+layout: project
 title: "Probabilistic stock-price forecasting"
 description: "Fractional Brownian motion, XGBoost and KDE intervals"
 importance: 5

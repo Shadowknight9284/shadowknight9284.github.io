@@ -1,5 +1,6 @@
 ---
 layout: post
+title: "QuoteGate wins a prize at HackRU Fall 2026"
 date: 2026-10-01
 inline: true
 related_posts: false

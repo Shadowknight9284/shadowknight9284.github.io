@@ -1,5 +1,5 @@
 ---
-layout: page
+layout: project
 title: "RUDegrees.com"
 description: "Degree planning used by 550+ Rutgers students"
 importance: 7

@@ -1,14 +1,13 @@
 ---
-layout: page
+layout: lesson
 title: What are the chances it lands there?
 permalink: /learn/distributions/
-description: Four common distributions, the chance of landing in an interval, and what the mean and standard deviation measure. Notes by Nav.
+description: "Four common distributions, the chance of landing in an interval, and what the mean and standard deviation measure."
+lesson: 4
+topic: probability
+minutes: 6
 nav: false
 ---
-{% include learn_widget_css.html %}
-
-<p class="lesson-meta">Notes by Nav · probability · about 6 minutes · <a href="/learn/clt/">← central limit theorem</a> · <a href="/learn/coverage/">confidence intervals →</a></p>
-
 **The question.** A distribution says how likely each value of a random quantity is. How do you read the chance
 that it lands between two numbers, and what do the mean and standard deviation tell you about the shape?
 

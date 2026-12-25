@@ -13,8 +13,8 @@ an email, submit an application or post anything for me.
 
 ### What's in it
 
-- **A local language model.** A 30B mixture-of-experts model (Qwen3-Coder-30B-A3B) served with vLLM on two RTX 3090s,
-  with a 64k-token context.
+- **A local language model.** A 35B mixture-of-experts model (Qwen4-35B-A3B) served with vLLM on two RTX 3090s,
+  with a 128k-token context.
 - **A vector database of my own material**, about 19,000 chunks in Qdrant: my notes and trackers, research code and
   papers I've written, my math notes, arXiv papers I read, and my past AI coding sessions.
 - **An assistant on Discord**, with one channel per area of my life (PhD applications, job search, research, to-dos,
@@ -58,7 +58,6 @@ approve it. [Read the notebook](/blog/).
   <strong>My lab (private network only)</strong>
   <p style="margin:.4rem 0 .6rem;font-size:.9rem">These only open from devices on my own network.</p>
   <a class="btn btn-sm z-depth-0" role="button" href="https://hermes-vm.tail5c4963.ts.net:8443" target="_blank" rel="noopener">Dashboard</a>
-  <a class="btn btn-sm z-depth-0" role="button" href="https://pranavcodingvm.tail5c4963.ts.net" target="_blank" rel="noopener">Open WebUI</a>
   <a class="btn btn-sm z-depth-0" role="button" href="https://hermes-vm.tail5c4963.ts.net" target="_blank" rel="noopener">Hermes</a>
   <a class="btn btn-sm z-depth-0" role="button" href="https://hermes-vm.tail5c4963.ts.net:8443/homelab" target="_blank" rel="noopener">Homelab status</a>
 </div>

@@ -30,10 +30,10 @@ body = body.replace(pubs.group(0), "\\resumeItemListStart\n" + "".join(
 body = body.replace("\\'e", "é").replace("\\small\\textit", "\\textit")
 seed = ("%-------------------------\n% Pranav Tikkawar — cv.tex\n% Edit anything on the left, then hit Recompile.\n"
         "%-------------------------\n\\documentclass[letterpaper,10pt]{article}\n" + body + "\n")
-h = (R / "resume.html").read_text()
+h = (R / "resume-editor.html").read_text()
 a = h.index('<script type="text/plain" id="seed-cv">') + len('<script type="text/plain" id="seed-cv">')
 b = h.index("</script>", a)
-(R / "resume.html").write_text(h[:a] + "\n" + seed + h[b:])
+(R / "resume-editor.html").write_text(h[:a] + "\n" + seed + h[b:])
 
 # ---------- config: name highlighting in publications, email ----------
 c = (R / "_config.yml").read_text()
