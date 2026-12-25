@@ -1,5 +1,5 @@
 ---
-layout: page
+layout: project
 title: "History-dependent multistate models of cascading failure"
 description: "Graph-structured CTMCs whose rates depend on each parent's last transition"
 importance: 1

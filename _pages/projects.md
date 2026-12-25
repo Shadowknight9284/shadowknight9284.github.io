@@ -7,6 +7,8 @@ nav: true
 nav_order: 4
 display_categories: [research, built]
 horizontal: false
+_styles: >
+  .projects .card-title { font-size: 1.25rem; line-height: 1.3; }
 ---
 
 <div class="projects">

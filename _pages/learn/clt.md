@@ -1,14 +1,13 @@
 ---
-layout: page
+layout: lesson
 title: Why the bell curve shows up
 permalink: /learn/clt/
-description: The central limit theorem with dice you can average. Notes by Nav, lesson 3 of 3 (pilot).
+description: "The central limit theorem with dice you can average."
+lesson: 3
+topic: probability
+minutes: 5
 nav: false
 ---
-{% include learn_widget_css.html %}
-
-<p class="lesson-meta">Notes by Nav · probability · about 5 minutes · <a href="/learn/lln/">← law of large numbers</a></p>
-
 **The question.** One die roll is flat: every face is equally likely. Average a few rolls and a bell curve
 appears. Where does it come from, and how wide is it?
 
@@ -39,4 +38,3 @@ rolls do you need?</summary>
 <b>Four times as many.</b> The spread is $\sigma/\sqrt n$, so halving it needs $\sqrt n$ to double, i.e. $n$ to
 quadruple. Try $n = 5$ and then $n = 20$ above.</details>
 
-<p class="lesson-meta">Next: <a href="/learn/distributions/">distributions and the chance of an interval →</a></p>

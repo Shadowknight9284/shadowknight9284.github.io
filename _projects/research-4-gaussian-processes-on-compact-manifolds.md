@@ -1,5 +1,5 @@
 ---
-layout: page
+layout: project
 title: "Gaussian processes on compact manifolds"
 description: "Matérn fields on spheres, tori and lattices via SPDEs"
 importance: 4

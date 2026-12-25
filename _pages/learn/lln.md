@@ -1,15 +1,13 @@
 ---
-layout: page
+layout: lesson
 title: Why averages settle down
 permalink: /learn/lln/
-description: The law of large numbers with coin flips you can rerun. Notes by Nav, lesson 2 of 3 (pilot).
+description: "The law of large numbers with coin flips you can rerun."
+lesson: 2
+topic: probability
+minutes: 4
 nav: false
 ---
-{% include learn_widget_css.html %}
-
-<p class="lesson-meta">Notes by Nav · probability · about 4 minutes · <a href="/learn/bayes/">← Bayes</a> ·
-<a href="/learn/clt/">next: central limit theorem →</a></p>
-
 **The question.** Flip a fair coin 10 times and you might see 7 heads. Flip it 1000 times and you'll almost never
 see 700. Why does the share of heads get *more* predictable as you flip more?
 
@@ -43,4 +41,3 @@ more likely to be heads?</summary>
 outweighed by many future flips, not because the coin compensates. Try the widget: early wiggles never get
 "paid back", they just shrink in importance.</details>
 
-<p class="lesson-meta"><a href="/learn/clt/">Next: why the bell curve shows up →</a></p>

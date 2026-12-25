@@ -1,5 +1,5 @@
 ---
-layout: page
+layout: project
 title: "Diffusion models for offshore wind (enerdatasynth)"
 description: "Synthetic 24-hour wind profiles at 5-minute resolution"
 importance: 5

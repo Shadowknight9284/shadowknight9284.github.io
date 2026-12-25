@@ -1,0 +1,27 @@
+---
+layout: default
+---
+{%- comment -%} One look for every lesson: number, topic, reading time, and previous / next links. {%- endcomment -%}
+{% assign lessons = site.pages | where_exp: "p", "p.lesson" | sort: "lesson" %}
+{% assign prev_n = page.lesson | minus: 1 %}
+{% assign next_n = page.lesson | plus: 1 %}
+{% assign prev_lesson = lessons | where: "lesson", prev_n | first %}
+{% assign next_lesson = lessons | where: "lesson", next_n | first %}
+{% include learn_widget_css.html %}
+<div class="post">
+  <header class="post-header">
+    <h1 class="post-title">{{ page.title }}</h1>
+    <p class="post-description">{{ page.description }}</p>
+  </header>
+  <p class="lesson-meta">
+    <a href="{{ '/learn/' | relative_url }}">Notes by Nav</a> &middot; lesson {{ page.lesson }} of {{ lessons.size }} &middot; {{ page.topic }} &middot;
+    about {{ page.minutes }} minutes
+  </p>
+
+  <article>{{ content }}</article>
+
+  <nav class="lesson-nav" aria-label="Lessons">
+    <span>{% if prev_lesson %}<a href="{{ prev_lesson.url | relative_url }}">&larr; {{ prev_lesson.title }}</a>{% endif %}</span>
+    <span>{% if next_lesson %}<a href="{{ next_lesson.url | relative_url }}">{{ next_lesson.title }} &rarr;</a>{% endif %}</span>
+  </nav>
+</div>

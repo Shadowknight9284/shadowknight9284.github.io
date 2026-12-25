@@ -1,5 +1,5 @@
 ---
-layout: page
+layout: project
 title: "Mathematics LLM research"
 description: "Synthetic logic problems from textbooks and arXiv LaTeX"
 importance: 7

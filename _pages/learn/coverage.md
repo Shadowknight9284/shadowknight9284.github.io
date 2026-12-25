@@ -1,14 +1,13 @@
 ---
-layout: page
+layout: lesson
 title: What 95% confidence actually means
 permalink: /learn/coverage/
-description: Fifty confidence intervals from fifty samples; about 95% of them catch the true mean. Notes by Nav.
+description: "Fifty confidence intervals from fifty samples; about 95% of them catch the true mean."
+lesson: 5
+topic: statistics
+minutes: 5
 nav: false
 ---
-{% include learn_widget_css.html %}
-
-<p class="lesson-meta">Notes by Nav · statistics · about 5 minutes · <a href="/learn/distributions/">← distributions</a> · <a href="/learn/acf/">autocorrelation →</a></p>
-
 **The question.** A study reports "a 95% confidence interval of 48.1 to 55.9". Does that mean there's a 95% chance
 the true value is in there?
 

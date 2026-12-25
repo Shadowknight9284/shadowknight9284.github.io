@@ -1,5 +1,5 @@
 ---
-layout: page
+layout: project
 title: "Classifying aviation safety reports"
 description: "LoRA-tuned SafeAeroBERT on 184,368 NASA ASRS narratives"
 importance: 6

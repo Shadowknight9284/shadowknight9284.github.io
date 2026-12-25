@@ -1,5 +1,5 @@
 ---
-layout: page
+layout: project
 title: "Honors thesis: cascading failures in power grids"
 description: "Taking the multistate models to real grid data"
 importance: 2

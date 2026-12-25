@@ -1,14 +1,13 @@
 ---
-layout: page
+layout: lesson
 title: What a positive test really means
 permalink: /learn/bayes/
-description: Bayes' rule with a crowd of 1000 people. Notes by Nav, lesson 1 of 3 (pilot).
+description: "Bayes' rule with a crowd of 1000 people."
+lesson: 1
+topic: probability
+minutes: 5
 nav: false
 ---
-{% include learn_widget_css.html %}
-
-<p class="lesson-meta">Notes by Nav · probability · about 5 minutes · <a href="/learn/lln/">next: law of large numbers →</a></p>
-
 **The question.** A test for a rare condition is 99% accurate. You test positive. How worried should you be?
 Most people say "99%". The real answer can be closer to a coin flip.
 

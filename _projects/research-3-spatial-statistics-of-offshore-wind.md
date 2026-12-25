@@ -1,5 +1,5 @@
 ---
-layout: page
+layout: project
 title: "Spatial statistics of offshore wind"
 description: "3D interpolation of hub-height wind off New Jersey"
 importance: 3

@@ -1,9 +1,10 @@
 ---
-layout: page
+layout: project
 title: "Pharma spatial"
 description: "Promotion, prescribing and disease burden, from public data"
 importance: 3
 category: built
+demo: https://shadowknight9284.github.io/pharma-spatial/
 github: https://github.com/Shadowknight9284/pharma-spatial
 ---
 
